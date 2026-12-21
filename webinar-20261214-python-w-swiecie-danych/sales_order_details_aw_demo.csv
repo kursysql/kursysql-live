@@ -1,0 +1,13 @@
+SalesOrderID,OrderDate,Status,ProductID,ProductName,CategoryName,OrderQty,UnitPrice,LineTotal
+71774,2008-06-01,5,680,"HL Road Frame - Black, 58",Components,1,1250,1250
+71774,2008-06-01,5,707,"Sport-100 Helmet, Red",Accessories,2,35,70
+71776,2008-06-02,5,770,"Road-650 Black, 60",Bikes,1,800,800
+71776,2008-06-02,5,870,Water Bottle - 30 oz.,Accessories,3,5,15
+71778,2008-06-03,5,712,AWC Logo Cap,Clothing,2,10,20
+71778,2008-06-03,5,789,"Road-250 Red, 58",Bikes,1,1200,1200
+71780,2008-06-04,6,777,"Mountain-100 Black, 44",Bikes,1,3400,3400
+71780,2008-06-04,6,707,"Sport-100 Helmet, Red",Accessories,1,35,35
+71782,2008-06-05,5,879,All-Purpose Bike Stand,Accessories,1,150,150
+71782,2008-06-05,5,711,"Sport-100 Helmet, Blue",Accessories,2,35,70
+71783,2008-06-06,5,922,Road Tire Tube,Accessories,4,3,12
+71783,2008-06-06,5,765,"Road-650 Red, 44",Bikes,1,900,900
